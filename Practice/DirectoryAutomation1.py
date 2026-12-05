@@ -1,7 +1,7 @@
 import sys
 import os
 
-def DirctoryScanner(DirName = "Marvellous"):
+def DirctoryScanner(DirName = "Directory Name"):
     Ret = False
 
     Ret = os.path.exists(DirName)
@@ -21,7 +21,7 @@ def DirctoryScanner(DirName = "Marvellous"):
 def main():
     Border = "-"*50
     print(Border)
-    print("-------- Marvellous Directory Automation ---------")
+    print("-------- Directory Automation ---------")
     print(Border)
 
     if(len(sys.argv) != 2):
